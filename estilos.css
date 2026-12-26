@@ -147,3 +147,6 @@ main{overflow-x:clip}
 .fin{padding:clamp(30px,5vw,70px) var(--g) 0}
 @media(hover:hover) and (pointer:fine){.volver:hover{background:#ffffff33}.volver:hover svg{transform:translateX(-4px)}}
 @media(max-width:760px){.org:before{background:radial-gradient(ellipse 90% 42% at 50% 34%,#5f86c9 0,#365a9cb0 36%,#23407550 64%,#0c173000 100%)}.portada.org>img{width:min(100vw,50svh);height:auto}}
+
+.correo{font:400 clamp(25px,3vw,44px)/1.2 Marcellus,Georgia,serif;overflow-wrap:anywhere;display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:760px){.portada{min-height:max(94svh,760px)}}
