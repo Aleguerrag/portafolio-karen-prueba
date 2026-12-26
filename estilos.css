@@ -197,3 +197,10 @@ h1,h2,.cifra{letter-spacing:-.012em}
 @keyframes tiempo{from{clip-path:inset(-9px 100% -9px -9px)}to{clip-path:inset(-9px -9px -9px -9px)}}
 @media(max-width:760px){.curso{--gc:34px}.curso li:nth-child(n){margin-left:0;padding:0 0 0 38px}.curso li:nth-child(even){margin-left:22px}.curso li:nth-child(n):before{top:14px}
 .curso li:nth-child(-n+3):after{content:"";position:absolute;top:21px;left:5px;width:26px;height:calc(100% + var(--gc));background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 100' preserveAspectRatio='none'%3E%3Cpath d='M2 0C2 50 24 50 24 100' fill='none' stroke='%238a1d3a' stroke-width='2' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}.curso li:nth-child(2):after{left:-17px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 100' preserveAspectRatio='none'%3E%3Cpath d='M24 0C24 50 2 50 2 100' fill='none' stroke='%238a1d3a' stroke-width='2' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E")}}
+
+/* publicación de Instagram: cabecera 54 px, video 4:5 y pie 156 px */
+.marca{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(36px,6vw,110px);align-items:center}
+.marca>div:last-child{display:grid;gap:clamp(44px,5vw,76px)}
+.insta{--w:min(400px,100%);width:var(--w);justify-self:center;container-type:inline-size;border-radius:28px;overflow:hidden;background:#fff}
+.insta iframe{display:block;width:100%;height:calc(125cqw + 210px);border:0;color-scheme:light}
+@media(max-width:760px){.marca{grid-template-columns:minmax(0,1fr)}.marca>div:last-child{display:contents}.marca .pila:first-child{order:-1}.marca .pila+.pila{order:1}}
